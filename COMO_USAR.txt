@@ -1,0 +1,39 @@
+ZENT SIGN MAKER — PRIMERA VERSIÓN
+=================================
+
+OPCIÓN RÁPIDA: ABRIR SIN INSTALAR
+---------------------------------
+1. Entrar en la carpeta "release".
+2. Hacer doble clic en "Zent-Sign-Maker.html".
+3. Cargar un SVG.
+4. Configurar ancho, profundidad y calidad.
+5. Descargar el STL.
+
+El procesamiento se realiza en la computadora. El SVG no se envía a ningún servidor.
+
+PREPARACIÓN DEL SVG
+-------------------
+- Convertir los textos a curvas o contornos.
+- Usar formas cerradas con relleno.
+- Evitar archivos compuestos solamente por líneas o trazos.
+- Mantener un viewBox correcto.
+- Revisar contornos superpuestos antes de exportar.
+
+EJECUTAR EL PROYECTO PARA DESARROLLO
+------------------------------------
+1. Instalar Node.js 22 o superior.
+2. Abrir una terminal en esta carpeta.
+3. Ejecutar: npm install
+4. Ejecutar: npm run dev
+5. Abrir la dirección que aparece en la terminal.
+
+CREAR NUEVAMENTE LA VERSIÓN DE UN SOLO ARCHIVO
+----------------------------------------------
+npm run build:standalone
+
+PRÓXIMA ETAPA
+-------------
+- Caja hueca.
+- Base y tapa separadas.
+- Encastre con tolerancia configurable.
+- Exportación de cada pieza a STL.
